@@ -3,3 +3,6 @@
 
 ## 教材：手把手教會您做拇指鋼琴
 [<img src="https://github.com/kidspring/kalimba/blob/master/res/img/howto.png">](https://docs.google.com/presentation/d/1ombwtCrFeX55ycoCWN8sv5blNCAA0HN-YVgbtQ18Z9M/edit?usp=sharing)
+
+## 練習曲
+[<img src="https://github.com/kidspring/kalimba/blob/master/res/img/play.jpg">](https://docs.google.com/presentation/d/10uN-RpKAFMiZQQXqPYC7_C3JjKdatckLzdHvDxSQy9k/edit#slide=id.p)
