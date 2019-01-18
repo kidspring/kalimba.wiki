@@ -1,6 +1,8 @@
 ## 2nd 課程教材
-
+### 音樂與聲音
 [<img src="https://github.com/kidspring/kalimba/blob/master/res/49759075_234298164130846_7631373800784789504_o.jpg">](https://docs.google.com/presentation/d/1kVPvtIdDi1zgCirx_jZogpp2ImDsu2UZpw3M9SVhMpM/edit#slide=id.g38102d54cb_0_40)
+### 手把手
+[<img src="https://raw.githubusercontent.com/kidspring/kalimba/master/res/img/DSC_0911.JPG">](https://docs.google.com/presentation/d/17jiP8YsEVNgbHrKNCBsa9rT2A7L24bxGdskpByJ5F4U/edit#slide=id.p)
 
 
 
