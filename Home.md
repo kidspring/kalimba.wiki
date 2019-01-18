@@ -1,5 +1,6 @@
 ## 2nd 課程教材
-### [來做拇指鋼琴吧 !](https://docs.google.com/presentation/d/1kVPvtIdDi1zgCirx_jZogpp2ImDsu2UZpw3M9SVhMpM/edit#slide=id.g38102d54cb_0_40)
+
+[<img src="https://github.com/kidspring/kalimba/blob/master/res/49759075_234298164130846_7631373800784789504_o.jpg">](https://docs.google.com/presentation/d/1kVPvtIdDi1zgCirx_jZogpp2ImDsu2UZpw3M9SVhMpM/edit#slide=id.g38102d54cb_0_40)
 
 
 
