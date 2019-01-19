@@ -4,9 +4,7 @@
 ### 手把手
 [<img src="https://raw.githubusercontent.com/kidspring/kalimba/master/res/img/DSC_0911.JPG">](https://docs.google.com/presentation/d/17jiP8YsEVNgbHrKNCBsa9rT2A7L24bxGdskpByJ5F4U/edit#slide=id.p)
 
-
-
-
+### [HOWTO Video](https://www.youtube.com/watch?v=Wzltc_SWpr8)
 
 ## 1st 課程教材
 ### [教材：音樂與聲音](https://docs.google.com/presentation/d/1zj_D7mtNRiAnz5vdS7Hj0XBjbh6d01DHhhR2jjgHFj4/edit?usp=sharing)
