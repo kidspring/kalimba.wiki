@@ -1,3 +1,7 @@
+## 3rd 課程教材
+### [音樂與聲音](https://docs.google.com/presentation/d/1qZX6dV1y5XV0VqE9yZ6e3Rwxr3PmA6eTuWDxQ9se4G8/edit#slide=id.g54c9a6fd63_0_7)
+[<img src="https://github.com/kidspring/kalimba/blob/master/res/%E9%9F%B3%E6%A8%82%E8%88%87%E8%81%B2%E9%9F%B3.jpg">](https://docs.google.com/presentation/d/1qZX6dV1y5XV0VqE9yZ6e3Rwxr3PmA6eTuWDxQ9se4G8/edit#slide=id.g54c9a6fd63_0_7)
+
 ## 2nd 課程教材
 ### [音樂與聲音](https://docs.google.com/presentation/d/1kVPvtIdDi1zgCirx_jZogpp2ImDsu2UZpw3M9SVhMpM/edit#slide=id.g38102d54cb_0_40)
 [<img src="https://github.com/kidspring/kalimba/blob/master/res/49759075_234298164130846_7631373800784789504_o.jpg">](https://docs.google.com/presentation/d/1kVPvtIdDi1zgCirx_jZogpp2ImDsu2UZpw3M9SVhMpM/edit#slide=id.g38102d54cb_0_40)
